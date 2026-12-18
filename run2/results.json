@@ -1,0 +1,36 @@
+{
+  "channel": "P-1",
+  "settings": {
+    "seq_len": 30,
+    "hidden_size": 64,
+    "epochs": 50,
+    "lr": 0.001,
+    "threshold_percentile_of_validation": 99,
+    "seed": 0
+  },
+  "test_windows": 8476,
+  "anomalous_test_windows": 838,
+  "share_anomalous": 0.09886739027843322,
+  "lstm_autoencoder": {
+    "threshold": 0.09885554015636444,
+    "windows_flagged": 47,
+    "window_precision": 0.19148936170212766,
+    "window_recall": 0.010739856801909307,
+    "window_f1": 0.020338983050847456,
+    "average_precision": 0.07981195464936665,
+    "events_found": 1,
+    "events_total": 3,
+    "false_alarm_runs": 10
+  },
+  "rolling_zscore_baseline": {
+    "threshold": 3.3973605632781982,
+    "windows_flagged": 692,
+    "window_precision": 0.2904624277456647,
+    "window_recall": 0.2398568019093079,
+    "window_f1": 0.2627450980392157,
+    "average_precision": 0.18072908867596515,
+    "events_found": 3,
+    "events_total": 3,
+    "false_alarm_runs": 15
+  }
+}
